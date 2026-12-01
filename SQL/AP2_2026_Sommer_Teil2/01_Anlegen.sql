@@ -50,13 +50,13 @@ VALUES
 -- Archiv_Tierbestand anlegen
 
 CREATE TABLE Archiv_Tierbestand (
-	A_TBID INTEGER PRIMARY KEY, 
-	A_Tierkategorie TEXT NOT NULL, 
-	A_ChipNr TEXT NOT NULL, 
-	A_GebDat DATE NOT NULL, 
-	A_SchlachtDat DATE NOT NULL, 
+	A_TBID INTEGER PRIMARY KEY,
+	A_Tierkategorie TEXT NOT NULL,
+	A_ChipNr TEXT NOT NULL,
+	A_GebDat DATE NOT NULL,
+	A_SchlachtDat DATE NOT NULL,
 	A_MaxGewicht INTEGER);
-	
+
 INSERT INTO Archiv_Tierbestand (A_TBID, A_Tierkategorie, A_ChipNr, A_GebDat, A_SchlachtDat, A_MaxGewicht)
 VALUES
 	('505', 'Schweine', 'S02-333-322', '2020-04-01', '2023-04-01', '466'),
